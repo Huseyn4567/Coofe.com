@@ -1,0 +1,2194 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 100%;
+    background-color: rgb(74, 43, 35);
+    padding: 20px 0;
+    border-bottom: dashed rgb(255, 255, 255) 3px;
+    position: sticky;
+    left: 0;
+    top: o;
+}
+
+header>nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+header>nav .nav-logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+header>nav .nav-logo .photo{
+    height: 50px;
+    width: 50px;
+    cursor: pointer;
+}
+
+header>nav .nav-logo .photo>img{
+    height: 50px;
+    width: 50px;
+}
+
+header>nav .nav-logo>h1{
+    font-size: 1.8rem;
+    font-family: cursive;
+    font-weight: 600;
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+header>nav .nav-text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header>nav .nav-text>ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+header>nav .nav-text>ul .li1{
+    list-style: none;
+    font-size: 1.4rem;
+     font-family: cursive;
+    font-weight: 700;
+    color: rgb(221, 182, 111);
+    cursor: pointer;
+}
+
+header>nav .nav-text>ul .li2{
+    list-style: none;
+    font-size: 1.4rem;
+    font-family: cursive;
+    font-weight: 700;
+    color: rgb(193, 182, 179);
+    cursor: pointer;
+    transition: 0.6s;
+}
+
+header>nav .nav-text>ul .li2:hover{
+    color: rgb(221, 182, 111);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(74, 43, 35);
+}
+
+main .main-box1{
+    width: 100%;
+    display: flex;
+}
+
+main .main-box1 .box1-img{
+    width: 50%;
+    padding: 70px 0;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+main .main-box1 .box1-img .png{
+    width: 70%;
+    height: 500px;
+}
+
+main .main-box1 .box1-img .png>img{
+    width: 100%;
+    height: 500px;
+}
+
+
+
+
+
+
+
+main .main-box1 .box1-text{
+    width: 50%;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: start;
+    justify-content: center;
+}
+
+main .main-box1 .box1-text>h4{
+    font-size: 1.1rem;
+    color: rgb(100, 69, 48);
+    font-family: sans-serif;
+    cursor: pointer;
+}
+
+main .main-box1 .box1-text>span{
+    font-size: 3rem;
+    color: white;
+    font-family: cursive;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+main .main-box1 .box1-text>span>img{
+    width: 70px;
+    height: 70px;
+}
+
+main .main-box1 .box1-text>p{
+    font-size: 1.3rem;
+    font-family: sans-serif;
+    cursor: pointer;
+    color: white;
+}
+
+main .main-box1 .box1-text>button{
+    background-color: rgb(221, 182, 111);
+    padding: 10px 30px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    font-family: sans-serif;
+    color: rgb(15, 14, 14);
+    font-weight: 700;
+    border: none;
+    transition: 0.8s;
+}
+
+main .main-box1 .box1-text>button:hover{
+    background-color: blueviolet;
+    color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+
+
+
+
+
+
+
+main .main-box2{
+    width: 100%;
+    background-color: rgb(62, 37, 30);
+    display: flex;
+    border-radius: 80px 80px 0 0;
+}
+
+main .main-box2 .box2-sol{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    padding: 60px 20px;
+}
+
+main .main-box2 .box2-sol .btn1{
+    width: 170px;
+    height: 80px;
+    font-size: 1.2rem;
+    font-family: sans-serif;
+    font-weight: 700;
+    background-color: rgb(43, 23, 18);
+    color: white;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    transition: 0.7s;
+}
+
+main .main-box2 .box2-sol .btn1:hover{
+    background-color: blueviolet;
+}
+
+main .main-box2 .box2-sol>p{
+    font-size: 1.4rem;
+    color: white;
+    font-family: sans-serif;
+    cursor: pointer;
+}
+
+
+main .main-box2  .box2-sag{
+    width: 50%;
+    padding: 70px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+main .main-box2  .box2-sag .cofe{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+main .main-box2  .box2-sag .cofe .cofe-for{
+    width: 120px;
+    height: 200px;
+}
+
+main .main-box2  .box2-sag .cofe .cofe-for>img{
+    width: 120px;
+    height: 200px;
+}
+
+main .main-box2  .box2-sag .cofe>h6{
+    font-size: 1.2rem;
+    color: white;
+    font-family: cursive;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+main .main-box2  .box2-sag .cofe>p{
+    font-size: 1.3rem;
+    color: white;
+    font-family: cursive;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+main .main-box3{
+    width: 100%;
+    display: flex;
+    background-color: white;
+    border-radius: 80px 80px 0 0;
+}
+
+main .main-box3 .a1{
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0;
+}
+
+main .main-box3 .a1 .img-photo{
+    width: 70%;
+    height: 500px;
+    border-radius: 50px;
+}
+
+main .main-box3 .a1 .img-photo>img{
+    width: 100%;
+    height: 500px;
+    border-radius: 50px;
+}
+
+
+
+
+main .main-box3 .a2{
+    width: 50%;
+    padding: 40px 0;
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+
+main .main-box3 .a2 .a2-h1{
+    font-size: 3rem;
+    color: black;
+    font-family: cursive;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+main .main-box3 .a2 .a2-p{
+    font-size: 1.3srem;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+main .main-box4{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: rgb(73, 45, 38);
+    padding: 60px 0;
+    border-radius: 50px 50px 0 0;
+}
+
+main .main-box4 .main-box4-h1{
+    font-size: 2.3rem;
+    font-family: cursive;
+    font-weight: 700;
+    cursor: pointer;
+    color: white;
+    text-align: center;
+}
+
+main .main-box4 .b1{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+
+
+main .main-box4 .b1 .c1{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.6s;
+    cursor: pointer;
+}
+
+main .main-box4 .b1 .c1:hover{
+     background-color: rgb(64, 58, 70)
+}
+
+main .main-box4 .b1 .c1>img{
+    width: 150px;
+    height: 150pxs;
+    border-radius: 50%;
+}
+
+main .main-box4 .b1 .b1-span{
+    font-size: 1.3rem,;
+    cursor: pointer;
+    color: white;
+}
+
+
+
+main .main-box4 .b2{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+main .main-box4 .b2 .b2-span{
+    font-size: 1.3rem;
+    cursor: pointer;
+    color: white;
+}
+
+main .main-box4 .b2 .b2-photo{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.6s;
+    cursor: pointer;
+}
+
+main .main-box4 .b2 .b2-photo:hover{
+    background-color: rgb(64, 58, 70);
+}
+
+main .main-box4 .b2 .b2-photo>img{
+    width: 150px;
+    height: 150pxs;
+    border-radius: 50%;
+}
+
+
+
+
+
+
+
+main .main-box5{
+    width: 100%;
+    background-color: white;
+    display: flex;
+}
+
+
+main .main-box5 .main-box5-a{
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+main .main-box5 .main-box5-a .a-p{
+    font-size: 2rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+    color: black;
+}
+
+main .main-box5 .main-box5-a .a-h5{
+    font-size: 1rem;
+    font-family: cursive;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+main .main-box5 .main-box5-b{
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+main .main-box5 .main-box5-b  .main-box5-pht{
+    width: 300px;
+    height: 300px;
+    border-radius: 30px;
+}
+
+main .main-box5 .main-box5-b  .main-box5-pht>img{
+    width: 300px;
+    height: 300px;
+    border-radius: 30px;
+}
+
+
+
+
+
+
+
+
+main .main-box6{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: rgb(43, 23, 18);
+}
+
+
+main .main-box6 .yuxari{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 40px;
+}
+
+main .main-box6 .yuxari .yuxari-sol{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+main .main-box6 .yuxari .yuxari-sol .toplam{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+main .main-box6 .yuxari .yuxari-sol .toplam>img{
+    width: 50px;
+    height: 50px;
+}
+
+main .main-box6 .yuxari .yuxari-sol .toplam .t1{
+    font-size: 2rem;
+    font-family: cursive;
+    font-weight: 700;
+    font-weight: 600;
+    color: white;
+}
+
+
+
+main .main-box6 .yuxari .yuxari-sol .yuxari-h2{
+    font-size: 2rem;
+    font-family: cursive;
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+}
+
+
+
+main .main-box6 .yuxari .alt{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+main .main-box6 .yuxari .alt>input{
+    border: white solid 2px;
+    border-radius: 30px;
+    padding: 10px 20px;
+    color: white;
+    background-color: blue;
+}
+
+
+main .main-box6 .yuxari .alt .btn11{
+    padding: 10px 30px;
+    background-color: coral;
+    color: white;
+    border: solid 2px white;
+    border-radius: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(74, 43, 35);
+    padding: 20px;
+}
+
+footer .footer-yuxari{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+footer .footer-yuxari .footer-sol{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .footer-yuxari .footer-sol .qutu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+footer .footer-yuxari .footer-sol .qutu>img{
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+footer .footer-yuxari .footer-sol .qutu>p{
+    font-size: 2rem;
+    color: white;
+    font-family: cursive;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+footer .footer-yuxari .footer-sol>span{
+    font-size: 1.7rem;
+    font-family: cursive;
+    font-weight: 700;
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+    transition: 0.7s;
+}
+
+footer .footer-yuxari .footer-sol>span:hover{
+    color: rgb(105, 105, 139);
+}
+
+
+
+footer .footer-yuxari .footer-sag{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .footer-yuxari .footer-sag>input{
+    padding: 15px 30px;
+    background-color: black;
+    border: 2px solid white;
+    color: white;
+    font-family: sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    border-radius: 20px;
+}
+
+footer .footer-yuxari .footer-sag .trt1{
+    font-size: 1.5rem;
+    font-family: sans-serif;
+    font-weight: 600;
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 20px 0;
+    border-radius: 30px;
+    transition: 0.8s;
+}
+
+footer .footer-yuxari .footer-sag .trt1:hover{
+    background-color: rgb(55, 50, 50);
+    color: blueviolet;
+}
+
+
+
+
+
+
+
+
+
+footer .footer-asagi{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+footer .footer-asagi .f{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+    transition: 0.7s;
+}
+
+footer .footer-asagi .f:hover{
+    background-color: rgb(14, 12, 12);
+}
+
+footer .footer-asagi .i{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #612153;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+        transition: 0.7s;
+}
+
+
+footer .footer-asagi .i:hover{
+    background-color: rgb(14, 12, 12);
+}
+
+footer .footer-asagi .y{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+        transition: 0.7s;
+}
+
+
+footer .footer-asagi .y:hover{
+    background-color: rgb(14, 12, 12);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 1150px) {
+
+
+main .main-box2 .box2-sol{
+    width: 50%;
+    display: flex;
+    gap: 15px;
+    padding: 30px 10px;
+}
+
+
+main .main-box2 .box2-sol .btn1{
+    width: 140px;
+    height: 50px;
+    font-size: 1rem;
+    font-family: sans-serif;
+    font-weight: 700;
+    background-color: rgb(43, 23, 18);
+    color: white;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    transition: 0.7s;
+}
+
+main .main-box2 .box2-sol>p{
+    font-size: 1.2rem;
+    color: white;
+    font-family: sans-serif;
+    cursor: pointer;
+}
+
+main .main-box2  .box2-sag{
+    padding: 50px 0;
+}
+
+
+
+main .main-box3 .a1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0;
+}
+
+main .main-box3 .a1 .img-photo{
+    width: 50%;
+    height: 30px;
+    border-radius: 50px;
+}
+
+main .main-box3 .a1 .img-photo>img{
+    width: 100%;
+    height: 300px;
+    border-radius: 40px;
+}
+
+
+
+
+
+main .main-box3 .a1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+main .main-box3 .a1 .img-photo{
+    width: 50%;
+    height: 300px;
+    border-radius: 30px;
+}
+
+main .main-box3 .a1 .img-photo>img{
+    width: 100%;
+    height: 300px;
+    border-radius: 50px;
+}
+
+
+
+
+main .main-box3 .a2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 0;
+}
+
+
+
+main .main-box5 .main-box5-a .a-p{
+    font-size: 1.5rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+    color: black;
+}
+
+
+main .main-box5 .main-box5-a .a-h5{
+    font-size: 0.8rem;
+    font-family: cursive;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 991px) {
+
+header>nav .nav-logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+header>nav .nav-logo .photo{
+    height: 40px;
+    width: 40px;
+}
+
+header>nav .nav-logo .photo>img{
+    height: 40px;
+    width: 40px;
+}
+
+header>nav .nav-logo>h1{
+    font-size: 1.4rem;
+}
+
+
+header>nav .nav-text>ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+header>nav .nav-text>ul .li1{
+    font-size: 1.1rem;
+}
+
+header>nav .nav-text>ul .li2{
+    font-size: 1.1rem;
+}
+
+
+
+
+
+
+main .main-box1 .box1-img{
+    width: 50%;
+    padding: 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main .main-box1 .box1-img .png{
+    width: 50%;
+    height: 300px;
+}
+
+main .main-box1 .box1-img .png>img{
+    width: 100%;
+    height: 300px;
+}
+
+main .main-box1 .box1-text{
+    padding: 0 10px;
+}
+
+
+main .main-box1 .box1-text>h4{
+    font-size: 0.7rem;
+}
+
+main .main-box1 .box1-text>span{
+    font-size: 1.7rem;
+}
+
+
+main .main-box1 .box1-text>span>img{
+    width: 50px;
+    height: 50px;
+}
+
+main .main-box1 .box1-text>p{
+    font-size: 0.9rem;
+}
+
+main .main-box1 .box1-text>button{
+    background-color: rgb(221, 182, 111);
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-family: sans-serif;
+    color: rgb(15, 14, 14);
+    font-weight: 600;
+}
+
+
+
+
+
+
+
+main .main-box2 .box2-sol{
+    display: flex;
+    gap: 15px;
+    padding: 30px 10px;
+}
+
+
+main .main-box2 .box2-sol .btn1{
+    width: 100px;
+    height: 50px;
+    font-size: 0.7rem;
+    font-family: sans-serif;
+    font-weight: 700;
+    background-color: rgb(43, 23, 18);
+    color: white;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+main .main-box2 .box2-sol>p{
+    font-size: 0.8rem;
+    color: white;
+    font-family: sans-serif;
+    cursor: pointer;
+}
+
+main .main-box2  .box2-sag{
+    padding: 40px 0;
+}
+
+main .main-box2  .box2-sag .cofe .cofe-for{
+    width: 90px;
+    height: 150px;
+}
+
+main .main-box2  .box2-sag .cofe .cofe-for>img{
+    width: 90px;
+    height: 150px;
+}
+
+main .main-box2  .box2-sag .cofe{
+    display: flex;
+    gap: 10px;
+}
+
+main .main-box2  .box2-sag .cofe>h6{
+    font-size: 0.9rem;
+    color: white;
+    font-family: cursive;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+main .main-box2  .box2-sag .cofe>p{
+    font-size: 1rem;
+    color: white;
+    font-family: cursive;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+
+
+main .main-box3 .a1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0;
+}
+
+main .main-box3 .a1 .img-photo{
+    width: 60%;
+    height: 300px;
+    border-radius: 30px;
+}
+
+main .main-box3 .a1 .img-photo>img{
+    width: 100%;
+    height: 300px;
+    border-radius: 50px;
+}
+
+
+
+
+main .main-box3 .a2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 0;
+}
+
+
+
+
+
+
+
+main .main-box4{
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    padding: 40px 0;
+    border-radius: 40px 40px 0;
+}
+
+main .main-box4 .main-box4-h1{
+    font-size: 1.5rem;
+}
+
+
+
+
+main .main-box4 .b1 .c1{
+    height: 140px;
+    width: 140px;
+    border-radius: 50%;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main .main-box4 .b1 .c1>img{
+    width: 100px;
+    height: 100pxs;
+    border-radius: 50%;
+}
+
+main .main-box4 .b1 .b1-span{
+    font-size: 0.9rem,;
+    cursor: pointer;
+    color: white;
+}
+
+
+
+main .main-box4 .b2 .b2-span{
+    font-size: 0.9rem;
+    cursor: pointer;
+    color: white;
+}
+
+main .main-box4 .b2 .b2-photo{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main .main-box4 .b2 .b2-photo>img{
+    width: 100px;
+    height: 100pxs;
+    border-radius: 50%;
+}
+
+
+main .main-box5 .main-box5-a .a-p{
+    font-size: 1.2rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+    color: black;
+}
+
+
+main .main-box5 .main-box5-a .a-h5{
+    font-size: 0.8rem;
+    font-family: cursive;
+    font-weight: 700;
+    cursor: pointer;
+
+}
+
+
+
+main .main-box6{
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+footer .footer-asagi{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+footer .footer-asagi .f{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+    transition: 0.7s;
+}
+
+footer .footer-asagi .f:hover{
+    background-color: rgb(14, 12, 12);
+}
+
+footer .footer-asagi .i{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #612153;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+        transition: 0.7s;
+}
+
+
+footer .footer-asagi .i:hover{
+    background-color: rgb(14, 12, 12);
+}
+
+footer .footer-asagi .y{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+        transition: 0.7s;
+}
+
+
+footer .footer-asagi .y:hover{
+    background-color: rgb(14, 12, 12);
+}
+
+
+
+
+
+
+
+
+
+
+
+footer .footer-yuxari{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 30px;
+    gap: 10px;
+}
+
+footer .footer-yuxari .footer-sol{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+footer .footer-yuxari .footer-sol .qutu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+footer .footer-yuxari .footer-sol .qutu>img{
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+}
+
+footer .footer-yuxari .footer-sol .qutu>p{
+    font-size: 1.3rem;
+    color: white;
+    font-family: cursive;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+footer .footer-yuxari .footer-sol>span{
+    font-size: 1.2rem;
+    font-family: cursive;
+    font-weight: 700;
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+    transition: 0.7s;
+}
+
+
+
+
+footer .footer-yuxari .footer-sag{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+footer .footer-yuxari .footer-sag>input{
+    padding: 15px 30px;
+    background-color: black;
+    border: 2px solid white;
+    color: white;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 1.3rem;
+    border-radius: 15px;
+}
+
+footer .footer-yuxari .footer-sag .trt1{
+    font-size: 1rem;
+    font-family: sans-serif;
+    font-weight: 600;
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 15px 0;
+    border-radius: 30px;
+    transition: 0.8s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 768px) {
+
+header>nav .nav-text{
+    display: none;
+}
+
+
+main .main-box1 .box1-img{
+    width: 100%;
+    padding: 30px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main .main-box1{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+main .main-box1 .box1-text{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding: 20px 0;
+}
+
+
+
+
+
+
+
+
+main .main-box2{
+    width: 100%;
+    display: flex;
+    gap: 50px;
+    flex-direction: column;
+    border-radius: 60px 60px 0 0;
+    padding: 20px 0;
+}
+
+main .main-box2 .box2-sol{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+main .main-box2  .box2-sag{
+    width: 100%;
+    padding:  0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+
+
+main .main-box2  .box2-sag .cofe .cofe-for{
+    width: 120px;
+    height: 190px;
+}
+
+main .main-box2  .box2-sag .cofe .cofe-for>img{
+    width: 120px;
+    height: 190px;
+}
+
+main .main-box2  .box2-sag .cofe{
+    display: flex;
+    gap: 10px;
+}
+
+main .main-box2  .box2-sag .cofe>h6{
+    font-size: 1.2rem;
+    color: white;
+    font-family: cursive;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+main .main-box2  .box2-sag .cofe>p{
+    font-size: 1.4rem;
+    color: white;
+    font-family: cursive;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+
+
+main .main-box3{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: white;
+}
+
+
+main .main-box3 .a1{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+main .main-box3 .a1 .img-photo{
+    width: 70%;
+    height: 400px;
+    border-radius: 30px;
+}
+
+main .main-box3 .a1 .img-photo>img{
+    width: 100%;
+    height: 400px;
+    border-radius: 50px;
+}
+
+
+
+
+main .main-box3 .a2{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 0;
+}
+
+
+
+
+
+
+
+main .main-box4{
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    padding: 40px 0;
+}
+
+main .main-box4 .main-box4-h1{
+    font-size: 1rem;
+}
+
+
+main .main-box4 .b1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+
+main .main-box4 .b1 .c1{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main .main-box4 .b1 .c1>img{
+    width: 150px;
+    height: 150pxs;
+    border-radius: 50%;
+}
+
+main .main-box4 .b1 .b1-span{
+    font-size: 1.2rem,;
+    cursor: pointer;
+    color: white;
+}
+
+
+main .main-box4 .b2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+main .main-box4 .b2 .b2-span{
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: white;
+}
+
+main .main-box4 .b2 .b2-photo{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main .main-box4 .b2 .b2-photo>img{
+    width: 150px;
+    height: 150pxs;
+    border-radius: 50%;
+}
+
+
+
+
+
+
+
+
+
+main .main-box5{
+    width: 100%;
+    background-color: white;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+
+main .main-box5 .main-box5-a{
+    width: 100%;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+main .main-box5 .main-box5-a .a-p{
+    font-size: 1.2rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+    color: black;
+}
+
+main .main-box5 .main-box5-a .a-h5{
+    font-size: 0.9rem;
+    font-family: cursive;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+main .main-box5 .main-box5-b{
+    width: 100%;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+main .main-box5 .main-box5-b  .main-box5-pht{
+    width: 200px;
+    height: 200px;
+    border-radius: 30px;
+}
+
+main .main-box5 .main-box5-b  .main-box5-pht>img{
+    width: 200px;
+    height: 200px;
+    border-radius: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer .footer-yuxari{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    padding: 30px;
+    gap: 30px;
+}
+
+footer .footer-yuxari .footer-sol{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+footer .footer-yuxari .footer-sol .qutu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+footer .footer-yuxari .footer-sol .qutu>img{
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+
+footer .footer-yuxari .footer-sol .qutu>p{
+    font-size: 0.9rem;
+    color: white;
+    font-family: cursive;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+footer .footer-yuxari .footer-sol>span{
+    font-size: 0.8rem;
+    font-family: cursive;
+    font-weight: 700;
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+    transition: 0.7s;
+}
+
+
+
+
+footer .footer-yuxari .footer-sag{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+footer .footer-yuxari .footer-sag>input{
+    padding: 7px 10px;
+    background-color: black;
+    border: 2px solid white;
+    color: white;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 0.8rem;
+    border-radius: 10px;
+}
+
+footer .footer-yuxari .footer-sag .trt1{
+    font-size: 0.8rem;
+    font-family: sans-serif;
+    font-weight: 600;
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 8px 0;
+    border-radius: 30px;
+    transition: 0.8s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 576px) {
+
+header>nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+header>nav .nav-logo>h1{
+    font-size: 1.2rem;
+    font-family: cursive;
+    font-weight: 600;
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+
+header>nav .nav-logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+header>nav .nav-logo .photo{
+    height: 30px;
+    width: 30px;
+}
+
+header>nav .nav-logo .photo>img{
+    height: 30px;
+    width: 30px;
+}
+
+
+main .main-box1 .box1-img .png{
+    width: 30%;
+    height: 180px;
+}
+
+main .main-box1 .box1-img .png>img{
+    width: 100%;
+    height: 180px;
+}
+
+
+
+
+
+
+
+
+
+
+main .main-box1 .box1-text>h4{
+    font-size: 0.5rem;
+}
+
+main .main-box1 .box1-text>span{
+    font-size: 1.2rem;
+}
+
+
+main .main-box1 .box1-text>span>img{
+    width: 30px;
+    height: 30px;
+}
+
+main .main-box1 .box1-text>p{
+    font-size: 0.6rem;
+}
+
+main .main-box1 .box1-text>button{
+    background-color: rgb(221, 182, 111);
+    padding: 5px 5px;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    font-family: sans-serif;
+    color: rgb(15, 14, 14);
+    font-weight: 600;
+}
+
+
+
+
+main .main-box2 .box2-sol .btn1{
+    width: 100px;
+    height: 50px;
+    font-size: 0.6rem;
+    font-family: sans-serif;
+    font-weight: 700;
+    background-color: rgb(43, 23, 18);
+    color: white;
+    border-radius: 20px;
+}
+
+main .main-box2 .box2-sol>p{
+    font-size: 0.7rem;
+    color: white;
+}
+
+
+
+
+
+main .main-box3{
+    border-radius: 60px 60px 0 0;
+}
+
+main .main-box3 .a1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+main .main-box3 .a1 .img-photo{
+    width: 50%;
+    height: 200px;
+    border-radius: 50px;
+}
+
+main .main-box3 .a1 .img-photo>img{
+    width: 100%;
+    height: 200px;
+    border-radius: 50px;
+}
+
+
+
+
+main .main-box3 .a2{
+    padding: 40px 0;
+}
+
+
+main .main-box3 .a2 .a2-h1{
+    font-size: 1.2rem;
+    color: black;
+    font-family: cursive;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+main .main-box3 .a2 .a2-p{
+    font-size: 0.6rem;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+main .main-box4{
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    padding: 40px 0;
+}
+
+main .main-box4 .main-box4-h1{
+    font-size: 0.7rem;
+}
+
+
+main .main-box4 .b1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+
+main .main-box4 .b1 .c1{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main .main-box4 .b1 .c1>img{
+    width: 100px;
+    height: 100pxs;
+    border-radius: 50%;
+}
+
+main .main-box4 .b1 .b1-span{
+    font-size: 0.8rem,;
+    cursor: pointer;
+    color: white;
+}
+
+
+main .main-box4 .b2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+main .main-box4 .b2 .b2-span{
+    font-size: 0.8rem;
+    cursor: pointer;
+    color: white;
+}
+
+main .main-box4 .b2 .b2-photo{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main .main-box4 .b2 .b2-photo>img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+
+
+
+
+
+
+main .main-box5{
+    width: 100%;
+    background-color: white;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+
+main .main-box5 .main-box5-a{
+    width: 100%;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+main .main-box5 .main-box5-a .a-p{
+    font-size: 1rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+    color: black;
+}
+
+main .main-box5 .main-box5-a .a-h5{
+    font-size: 0.7rem;
+    font-family: cursive;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+main .main-box5 .main-box5-b{
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+main .main-box5 .main-box5-b  .main-box5-pht{
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+}
+
+main .main-box5 .main-box5-b  .main-box5-pht>img{
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+}
+
+
+
+
+
+
+
+footer .footer-asagi{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+footer .footer-asagi .f{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+    color: white;
+    font-size: 0.8rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+    transition: 0.7s;
+}
+
+footer .footer-asagi .f:hover{
+    background-color: rgb(14, 12, 12);
+}
+
+footer .footer-asagi .i{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #612153;
+    color: white;
+    font-size: 0.8rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+        transition: 0.7s;
+}
+
+
+footer .footer-asagi .i:hover{
+    background-color: rgb(14, 12, 12);
+}
+
+footer .footer-asagi .y{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    color: white;
+    font-size: 0.8rem;
+    cursor: pointer;
+    font-family: cursive;
+    font-weight: 700;
+        transition: 0.7s;
+}
+
+
+footer .footer-asagi .y:hover{
+    background-color: rgb(14, 12, 12);
+}
+
+
+
+
+
+
+
+
+}
